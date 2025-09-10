@@ -76,9 +76,7 @@ npm run server
 cd client
 npm install
 npm run dev
-```
-
-The frontend runs on [http://localhost:5173](http://localhost:5173) and the backend on [http://localhost:4000](http://localhost:4000).
+`
 
 ## Usage
 
@@ -89,5 +87,5 @@ The frontend runs on [http://localhost:5173](http://localhost:5173) and the back
 
 ---
 
-**Made with ❤️ by shadab**
+**Made  ❤️ by shadab**
 
